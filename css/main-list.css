@@ -4,3 +4,21 @@ img {
     width: 380px;
     height: 180px;
 }
+
+/* ////////////////// List /////////////////// */
+
+main ul {
+    list-style: none;
+	text-align: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+main a {
+    text-decoration: none;
+	color: white;
+	padding: 12px 20px;
+	outline: none;
+}
