@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@500;700&display=swap');
 
+/* /////////////////////////// Body //////////////////////////// */
+
 body {
 	min-height: 100dvh;
 	margin: 0;
@@ -10,27 +12,18 @@ body {
     grid-template-rows: 60px 1fr 100px;
 }
 
+/* /////////////////////////// Header ////////////////////////// */
+
 header {
+	position: sticky;
+	top: 0;
+	z-index: 1000;
 	background-color: navy;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	font-size: large;
 	font-weight: bold;
-}
-
-h1 {
-	font-size: 300%;
-	margin-top: 60px;
-	width: 100%;
-	text-align: center;
-}
-
-.desc {
-	font-size: 170%;
-	margin-top: 30px;
-	width: 100%;
-	text-align: center;
 }
 
 header ul {
@@ -50,6 +43,43 @@ header a {
 	outline: none;
 }
 
+/* ////////////////////////// Footer /////////////////////////// */
+
+footer {
+	background-color: #151517;
+}
+
+/* /////////////////////////// Title //////////////////////////// */
+
+h1 {
+	font-size: 300%;
+	margin-top: 60px;
+	width: 100%;
+	text-align: center;
+}
+
+h1 span {
+	margin-left: 12px;
+	margin-right: 12px;
+}
+
+/* ///////////////////////////// List ///////////////////////// */
+
+ul {
+	list-style: none;
+}
+
+/* ///////////////////////// Text ////////////////////////// */
+
+.desc {
+	font-size: 170%;
+	margin-top: 30px;
+	width: 100%;
+	text-align: center;
+}
+
+/* ////////////////////////////// Text Align /////////////////////////// */
+
 .left-align {
 	text-align: left;
 }
@@ -57,6 +87,8 @@ header a {
 .right-align {
 	text-align: right;
 }
+
+/* /////////////////////////// Page Divide ////////////////////////// */
 
 .quater-page {
 	width: 25%;
@@ -66,6 +98,8 @@ header a {
 	width: 50%;
 }
 
+/* ///////////////////////// French Flag Color /////////////////////// */
+
 .red {
 	color: red;
 }
@@ -74,21 +108,16 @@ header a {
 	color:blue
 }
 
-h1 span {
-	margin-left: 12px;
-	margin-right: 12px;
+/* //////////////////////////////// Top 3 Color /////////////////////////////// */
+
+.first {
+	color: gold;
 }
 
-.ml-link {
-	text-decoration: none;
-	color: white;
-	padding: 12px 20px;
-	outline: none;
+.second {
+	color: silver;
 }
 
-.ul-link {
-	text-decoration: none;
-	color: white;
-	padding: 12px 20px;
-	outline: none;
+.third {
+	color: #CD7F32;
 }

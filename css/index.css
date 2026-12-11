@@ -1,0 +1,16 @@
+.button-list {
+	list-style: none;
+	text-align: center;
+	display: flex;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.button-link {
+	text-decoration: none;
+	color: white;
+	padding: 12px 20px;
+	outline: none;
+}
